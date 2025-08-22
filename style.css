@@ -1,0 +1,119 @@
+
+
+@font-face {
+    font-family: 'IDroid';
+    src:url('IDroid.ttf.woff') format('woff'),
+        url('IDroid.ttf.svg#IDroid') format('svg'),
+        url('IDroid.ttf.eot'),
+        url('IDroid.ttf.eot?#iefix') format('embedded-opentype'); 
+    font-weight: normal;
+    font-style: normal;
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #a9ffc7e1;
+}
+
+header{
+    background-image: linear-gradient(to bottom , #0CF25D, #065f2c);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+}
+
+nav{
+    text-align: left;
+    padding: 0px 0p 10px 0pxx;
+    margin:  40px 0px 5px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #0CF25D;
+}
+
+header h1 {
+    font-family:Arial, sans-serif;
+    font-size: 2.5em;
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+    background-color: white;
+    width: 60%;
+    height: 100%;
+    text-align: justify;
+    align-items: center;
+    margin: 0 auto;
+    box-shadow: 0 0 5px #0000004c;
+}
+
+main h2 {
+    font-family: 'IDroid', Arial, sans-serif;
+    font-size: 1.5em;
+    color: #065f2c;
+    margin-top: 0;
+}
+
+main p {
+    font-size: 1.1em;
+    text-indent: 20px;
+}
+
+.com-cor {
+
+    background-image: linear-gradient(to right,#0cf25d5c, #ffffff6f);
+    border-radius: 5px;
+    margin-bottom: 20px;
+
+}
+
+#dan-droids {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+#irina-blok {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    max-width: 300px;
+}
+
+#bugdroid {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.container-video {
+    position: relative;
+    overflow: hidden;
+    max-width: 113%;
+    background-color: #065f2c;
+    
+    
+}
+
+#video {
+    background: #00592d; /* cor verde do fundo */
+  display: flex;
+  justify-content: center; /* centraliza horizontal */
+  align-items: center;     /* centraliza vertical */
+  height: 100vh;           /* ocupa a tela inteira */
+  margin: 0;
+}
